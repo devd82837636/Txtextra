@@ -1,0 +1,10 @@
+pyrofork
+tgcrypto
+motor
+aiohttp
+requests
+cloudscraper
+pycryptodome
+pytz
+flask
+python-dotenv

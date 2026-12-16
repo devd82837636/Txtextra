@@ -1,0 +1,58 @@
+{
+  "name": "TXT EXTRACTOR",
+  "description": "Telegram Bot using Pyrogram",
+  "repository": "https://github.com/DAXXTEAM",
+  "env": {
+    "API_ID": {
+      "description": "",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "",
+      "required": true
+    },
+    "OWNER_ID": {
+      "description": "",
+      "required": true
+    },
+    "SUDO_USERS": {
+      "description": "Space or comma separated extra admin user IDs",
+      "required": false
+    },
+    "CHANNEL_ID": {
+      "description": "Force-subscribe channel id (-100...). Leave empty to disable.",
+      "required": false
+    },
+    "MONGO_URL": {
+      "description": "",
+      "required": true
+    },
+    "PREMIUM_LOGS": {
+      "description": "Optional premium log channel id",
+      "required": false
+    },
+    "LOG_CHANNEL": {
+      "description": "Optional admin log channel id",
+      "required": false
+    },
+    "PREMIUM_REQUIRED": {
+      "description": "true = only premium users can extract",
+      "value": "true",
+      "required": false
+    }
+  },
+  "stack": "heroku-22",
+  "addons": [],
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git"
+    }
+  ]
+}
